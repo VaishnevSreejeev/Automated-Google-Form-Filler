@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+playwright
+google-generativeai
+python-dotenv
+jinja2
+python-multipart
+authlib
+itsdangerous
+httpx
+websockets
+playwright-stealth

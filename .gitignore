@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+chrome_data/
+venv/
+.DS_Store
+error.log
+full_debug_log.txt
+full_logs.txt
+cookies.txt
