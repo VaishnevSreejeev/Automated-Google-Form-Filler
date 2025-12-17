@@ -1,10 +1,8 @@
-__pycache__/
-*.pyc
 .env
 chrome_data/
-venv/
-.DS_Store
-error.log
-full_debug_log.txt
+__pycache__/
+*.pyc
+*.log
 full_logs.txt
 cookies.txt
+.vscode/
